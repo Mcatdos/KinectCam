@@ -1,0 +1,6 @@
+#!/bin/sh
+# KinectCam 360 — lanzador de la AppImage
+HERE="$(dirname "$(readlink -f "$0")")"
+# libusb del sistema primero; la incluida aquí es solo el respaldo
+export KINECTCAM_LIBDIR="$HERE/usr/lib"
+exec "$HERE/usr/bin/kinectcam" "$@"

@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=KinectCam 360
+GenericName=Cámara Kinect
+Comment=Usa el Kinect de Xbox 360 como cámara web en cualquier aplicación
+Exec=kinectcam
+Icon=kinectcam
+Terminal=false
+Categories=AudioVideo;Video;
+Keywords=kinect;webcam;camara;cámara;xbox;infrarrojo;profundidad;v4l2loopback;
+StartupWMClass=KinectCam
