@@ -82,7 +82,7 @@ Requiere `libX11` para enlazar; `libusb-1.0` se carga al ejecutar, y para
 actualizarse usa `curl` y `sha256sum`.
 
 Para publicar una versión: subir `version` en `Cargo.toml`, ejecutar
-`tools/release.sh runtime-x86_64` (con el runtime de
+`bash tools/release.sh runtime-x86_64` (con el runtime de
 https://github.com/AppImage/type2-runtime) y subir `release/` completa en un solo
 commit.
 
